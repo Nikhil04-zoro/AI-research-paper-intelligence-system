@@ -180,4 +180,4 @@ for r in results:
 
 ## 🙋 Author
 
-Built by **Singaram Hemalatha** — Coding Blocks Internship, Project 2.
+**Nikhil Kumar Karn** — Coding Blocks Internship, Project 2.
